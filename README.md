@@ -8,6 +8,7 @@ CampusGuard models the GIKI campus as a weighted graph. It finds safe evacuation
 
 | Folder / file | Contents |
 |---|---|
+| [`TEAM_DIVISION.md`](TEAM_DIVISION.md) | Which team member explains which code files in the viva |
 | [`START_HERE.md`](START_HERE.md) | Overview and which file covers which requirement in the brief |
 | [`1_Web_App/`](1_Web_App/) | Interactive GIKI campus map: open `index.html` in a browser to try routes, evacuation, incidents and rescue teams |
 | [`2_Code_Explained/`](2_Code_Explained/) | 25 files, one per key data structure or algorithm, with plain-English comments. Start with its [`README.md`](2_Code_Explained/README.md) |

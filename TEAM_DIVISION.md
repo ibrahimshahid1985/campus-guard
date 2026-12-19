@@ -24,7 +24,7 @@ The foundation everything else is built on: the hand-written containers, the gra
 
 | File | Topic | Cost |
 |---|---|---|
-| [01_dynamic_array.h](2_Code_Explained/01_dynamic_array.h) | Growable array: insert, update, delete, traverse | amortised O(1) append |
+| [01_dynamic_array.h](2_Code_Explained/01_dynamic_array.h) | Growable array: insert, update, delete, traverse | append O(1) avg, delete O(n) |
 | [02_stack.h](2_Code_Explained/02_stack.h) | Stack (last in, first out) | O(1) |
 | [03_queue.h](2_Code_Explained/03_queue.h) | Circular-array queue (first in, first out) | O(1) |
 | [04_campus_map_adjacency_matrix.cpp](2_Code_Explained/04_campus_map_adjacency_matrix.cpp) | Places, roads, V × V adjacency matrix, road cost model | |
@@ -32,7 +32,7 @@ The foundation everything else is built on: the hand-written containers, the gra
 | [06_bfs_reachable_shelters.cpp](2_Code_Explained/06_bfs_reachable_shelters.cpp) | BFS: reachable shelters | O(V²) |
 | [07_dfs_zones_recursive.cpp](2_Code_Explained/07_dfs_zones_recursive.cpp) | Recursive DFS: disconnected zones | O(V²) |
 | [08_dijkstra_shortest_path.cpp](2_Code_Explained/08_dijkstra_shortest_path.cpp) | Dijkstra: cheapest safe route | O(V²) |
-| [09_route_reconstruction_with_stack.cpp](2_Code_Explained/09_route_reconstruction_with_stack.cpp) | Rebuilding the route from `prev[]` with a stack | O(V) |
+| [09_route_reconstruction_with_stack.cpp](2_Code_Explained/09_route_reconstruction_with_stack.cpp) | Rebuilding the route from `prev[]` with a stack | O(route length) |
 | [13_road_blocked_recompute_routes.cpp](2_Code_Explained/13_road_blocked_recompute_routes.cpp) | A road is blocked or opened: every route is recomputed | |
 
 **Demo:** Menu 1 → 3 (BFS), 4 (zones), 5 and 6 (routes), 7 (block a road and show routes change).
@@ -69,10 +69,10 @@ Deciding which incident is most urgent and sending the right team to it.
 | File | Topic | Cost |
 |---|---|---|
 | [15_avl_tree.cpp](2_Code_Explained/15_avl_tree.cpp) | AVL tree: rotations, insert, delete, search, traversals | O(log n) |
-| [16_rescue_team_records.cpp](2_Code_Explained/16_rescue_team_records.cpp) | Team records: array + AVL index; add, move, remove | O(log n) lookup |
+| [16_rescue_team_records.cpp](2_Code_Explained/16_rescue_team_records.cpp) | Team records: array + AVL index; add, move, remove | find / add O(log n) |
 | [17_incident_records.cpp](2_Code_Explained/17_incident_records.cpp) | Incident fields, validation, revising | O(log n) |
 | [18_priority_rule.cpp](2_Code_Explained/18_priority_rule.cpp) | `score = 50 × severity + 0.5 × people + 2 × minutes waiting` | O(1) |
-| [19_binary_heap_priority_queue.cpp](2_Code_Explained/19_binary_heap_priority_queue.cpp) | Max-heap: insert, extract max, update, remove, rebuild | O(log n) |
+| [19_binary_heap_priority_queue.cpp](2_Code_Explained/19_binary_heap_priority_queue.cpp) | Max-heap: insert, extract max, update, remove, rebuild | insert / extract O(log n) |
 | [20_dispatch_nearest_free_team.cpp](2_Code_Explained/20_dispatch_nearest_free_team.cpp) | Most urgent incident gets the nearest free team | |
 | [21_complete_cancel_and_dispatch_check.cpp](2_Code_Explained/21_complete_cancel_and_dispatch_check.cpp) | Complete, cancel; check that no team is assigned twice | |
 

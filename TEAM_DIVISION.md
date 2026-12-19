@@ -1,24 +1,22 @@
 # Team division: who explains which code
 
-The 25 files in [`2_Code_Explained/`](2_Code_Explained/) are split among the three members by **feature**, so each person owns one complete part of the program from start to finish. Each share is about the same size (roughly 800 lines).
+The 25 files in [`2_Code_Explained/`](2_Code_Explained/) are split among the three members (Ibrahim, Hilal and Haniya) by **feature**, so each person owns one complete part of the program from start to finish. Each share is about the same size (roughly 800 lines).
 
-> Replace **Member A / B / C** with your names.
->
 > The brief says **every member must be able to explain the whole design**, not only their own part. Use this split to decide who leads each part in the viva and the demo, then read the other two parts as well.
 
 ## Summary
 
-| Member | Area | Files | Lines | Demo (menu) | Viva notes to master |
+| Who | Area | Files | Lines | Demo (menu) | Viva notes to master |
 |---|---|---|---|---|---|
-| **Member A** | Basic data structures, campus map and routes | 01-09, 13 | ~815 | Menu 1 | §1 Part 1 |
-| **Member B** | Shelters, sorting, searching and reports | 10, 11, 12, 14, 22-25 | ~790 | Menu 2 (1-8, 10), Menu 4 | §2 Part 2, §5 Part 3c |
-| **Member C** | AVL tree, rescue teams, incidents and dispatch | 15-21 | ~810 | Menu 2 → 9, Menu 3 | §3 Part 3a, §4 Part 3b |
+| **Ibrahim** (Part A) | Basic data structures, campus map and routes | 01-09, 13 | ~815 | Menu 1 | §1 Part 1 |
+| **Hilal** (Part B) | Shelters, sorting, searching and reports | 10, 11, 12, 14, 22-25 | ~790 | Menu 2 (1-8, 10), Menu 4 | §2 Part 2, §5 Part 3c |
+| **Haniya** (Part C) | AVL tree, rescue teams, incidents and dispatch | 15-21 | ~810 | Menu 2 → 9, Menu 3 | §3 Part 3a, §4 Part 3b |
 
 Shared by everyone: §0 (5-minute demo), §6 (datasets, tests, benchmarks) and §7 (general questions) in [`VIVA_NOTES.md`](3_Report_and_Viva/VIVA_NOTES.md).
 
 ---
 
-## Member A: data structures, campus map and routes
+## Part A (Ibrahim): data structures, campus map and routes
 
 The foundation everything else is built on: the hand-written containers, the graph, and every route algorithm.
 
@@ -41,7 +39,7 @@ The foundation everything else is built on: the hand-written containers, the gra
 
 ---
 
-## Member B: shelters, sorting, searching and reports
+## Part B (Hilal): shelters, sorting, searching and reports
 
 Getting people into shelters safely, keeping every record consistent, and producing the sorted reports.
 
@@ -62,7 +60,7 @@ Getting people into shelters safely, keeping every record consistent, and produc
 
 ---
 
-## Member C: AVL tree, rescue teams, incidents and dispatch
+## Part C (Haniya): AVL tree, rescue teams, incidents and dispatch
 
 Deciding which incident is most urgent and sending the right team to it.
 
@@ -85,6 +83,6 @@ Deciding which incident is most urgent and sending the right team to it.
 ## What each member should know from the others' parts
 
 - **Everyone:** the stack, queue and dynamic array (01-03), and that Dijkstra (08) gives the route costs used by shelters (10) and dispatch (20).
-- **Member B** uses Member A's Dijkstra (08) to choose shelters and Member C's AVL tree (15) to find allocations.
-- **Member C** uses Member A's Dijkstra (08) for team travel costs, and Member B's sorts (22, 23) sort the incident and team reports.
-- **Member A's** road changes (13) affect shelters (B) and dispatch (C), so all three should be able to explain what happens when a road is blocked.
+- **Hilal** uses Ibrahim's Dijkstra (08) to choose shelters and Haniya's AVL tree (15) to find allocations.
+- **Haniya** uses Ibrahim's Dijkstra (08) for team travel costs, and Hilal's sorts (22, 23) sort the incident and team reports.
+- **Ibrahim's** road changes (13) affect Hilal's shelters and Haniya's dispatch, so all three should be able to explain what happens when a road is blocked.
